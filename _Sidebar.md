@@ -1,6 +1,6 @@
 # Getting Started
-* [Quickstart](https://jekyllrb.com/docs/)
-* [Installation](https://jekyllrb.com/docs/installation/)
+* [Quickstart](https://github.com/haryenjindan/haryenjindan.github.io/wiki)
+* [Installation](https://github.com/haryenjindan/haryenjindan.github.io/wiki/Installation)
 * [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
 * [Community](https://jekyllrb.com/docs/community/)
 * [Step by Step Tutorial](https://jekyllrb.com/docs/step-by-step/01-setup/)
